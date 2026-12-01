@@ -265,6 +265,11 @@ export const en = {
     close: "Close",
     openFullScreen: "Open full screen",
     backToSite: "Back to sagan.dev",
+    passforge: {
+      title: "Passforge",
+      subtitle: "Create Apple Wallet PNG assets and download a Pass Designer ZIP.",
+      open: "Open Passforge",
+    },
     jwt: {
       title: "JWT decoder",
       subtitle: "Decode header and payload without sending the token anywhere.",

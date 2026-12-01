@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Passforge — Apple Wallet asset generator</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="header"><a href="https://sagan.dev">← sagan.dev</a><span>DEVELOPER TOOLBOX / PASSFORGE</span></header>
+  <main>
+    <div class="intro"><div><p class="eyebrow">APPLE WALLET ASSETS</p><h1>Passforge<span>.</span></h1><p>Turn your artwork into pixel-perfect Wallet assets. Upload a file or paste a public image URL.</p></div><button id="export" class="button primary" disabled>Download ZIP for Pass Designer</button></div>
+    <div class="layout">
+      <section aria-label="Asset editor">
+        <div class="notice">Images are sent to the Passforge server for processing and temporarily held in memory. PNGs always include an alpha channel.</div>
+        <div id="slots"></div>
+      </section>
+      <aside>
+        <div class="preview-panel"><p class="eyebrow">LIVE MOCKUP</p><h2>Wallet preview</h2><p class="muted">An illustrative preview, not an exact device rendering.</p>
+          <div class="wallet" id="wallet">
+            <div class="wallet-top"><img id="mock-logo" alt=""><span id="mock-logo-placeholder">YOUR LOGO</span><img id="mock-icon" alt=""></div>
+            <div class="wallet-body"><span class="wallet-label">MEMBER</span><strong>Alex Morgan</strong><span class="wallet-label">STATUS</span><span>Ready for anything</span></div>
+            <div class="barcode"></div>
+          </div>
+          <div class="colors"><label>Foreground color <input type="color" id="foreground" value="#ffffff"></label><label>Label color <input type="color" id="label" value="#94a3b8"></label></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <template id="slot-template">
+    <article class="slot">
+      <div class="slot-heading"><div><h2 class="slot-title"></h2><p class="slot-sizes muted"></p></div><span class="slot-status" aria-live="polite"></span></div>
+      <div class="drop" tabindex="0" role="button"><strong>Drop an image here</strong><span>or choose SVG, PNG, JPG or WebP (max 25 MiB)</span><input type="file" accept=".svg,.png,.jpg,.jpeg,.webp,image/svg+xml,image/png,image/jpeg,image/webp" hidden></div>
+      <div class="url-row"><input class="url" type="url" placeholder="https://example.com/image.png" aria-label="Image URL"><button class="button from-url" type="button">Load URL</button></div>
+      <div class="options">
+        <label>Fit <select class="fit"><option value="contain">Contain</option><option value="cover">Cover</option></select></label>
+        <label>Padding <input class="padding" type="number" min="0" max="30" value="0"> %</label>
+        <label><input class="remove-bg" type="checkbox"> Remove background</label>
+        <label>Tolerance <input class="tolerance" type="number" min="1" max="100" value="20"></label>
+        <label class="artwork-option" hidden><input class="also-artwork" type="checkbox"> Generate Background Artwork too</label>
+      </div>
+      <div class="results"></div>
+    </article>
+  </template>
+  <script src="/app.js" defer></script>
+</body>
+</html>

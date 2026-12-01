@@ -31,6 +31,8 @@ export const DEV_TOOLS = [
   },
 ] as const;
 
+export const PASSFORGE_URL = "https://api.sagan.dev/";
+
 export type DevToolSlug = (typeof DEV_TOOLS)[number]["slug"];
 
 export function getDevTool(slug: string) {

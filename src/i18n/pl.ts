@@ -267,6 +267,11 @@ export const pl: Translations = {
     close: "Zamknij",
     openFullScreen: "Otwórz pełny ekran",
     backToSite: "Wróć do sagan.dev",
+    passforge: {
+      title: "Passforge",
+      subtitle: "Przygotuj pliki PNG do Apple Wallet i pobierz paczkę dla Pass Designera.",
+      open: "Otwórz Passforge",
+    },
     jwt: {
       title: "Dekoder JWT",
       subtitle: "Dekoduje header i payload bez wysyłania tokenu gdziekolwiek.",

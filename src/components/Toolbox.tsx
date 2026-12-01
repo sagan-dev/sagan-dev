@@ -5,10 +5,10 @@ import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import type { FormEvent } from "react";
-import { Braces, Maximize2, ShieldCheck, Wrench, X } from "lucide-react";
+import { Braces, Maximize2, ShieldCheck, WalletCards, Wrench, X } from "lucide-react";
 import { motion } from "framer-motion";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { DEV_TOOLS, getDevToolIconPath, type DevToolSlug } from "@/lib/dev-tools";
+import { DEV_TOOLS, PASSFORGE_URL, getDevToolIconPath, type DevToolSlug } from "@/lib/dev-tools";
 
 type JsonRecord = Record<string, unknown>;
 type ToolboxCopy = ReturnType<typeof useLanguage>["t"]["toolbox"];
@@ -941,6 +941,17 @@ export function Toolbox() {
               <LinuxTimeTool />
             </motion.div>
           </div>
+          <a
+            href={PASSFORGE_URL}
+            className="mt-6 flex items-center gap-4 rounded-xl border border-slate-700 bg-slate-900 p-5 transition-colors hover:border-cyan-500/50"
+          >
+            <WalletCards className="h-8 w-8 shrink-0 text-cyan-300" />
+            <span className="min-w-0 flex-1">
+              <span className="block text-lg text-white">{copy.passforge.title}</span>
+              <span className="text-sm text-slate-400">{copy.passforge.subtitle}</span>
+            </span>
+            <span className="text-sm text-cyan-300">{copy.passforge.open} →</span>
+          </a>
         </div>
       </div>
     </section>
@@ -1000,6 +1011,17 @@ export function DevToolLauncher() {
                   </button>
                 );
               })}
+              <a
+                href={PASSFORGE_URL}
+                data-testid="dev-tool-passforge"
+                className="flex w-full items-start gap-3 rounded-lg border border-slate-700 bg-slate-800/70 p-3 text-left transition-colors hover:border-cyan-500/50 hover:bg-slate-800"
+              >
+                <WalletCards className="h-11 w-11 shrink-0 rounded-md bg-slate-900 p-2 text-cyan-300" />
+                <span className="min-w-0 flex-1">
+                  <span className="block text-base text-white">{copy.passforge.title}</span>
+                  <span className="mt-1 block text-sm leading-relaxed text-slate-400">{copy.passforge.subtitle}</span>
+                </span>
+              </a>
             </div>
           </div>
         ) : null}
