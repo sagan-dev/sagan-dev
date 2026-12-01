@@ -29,9 +29,20 @@ export const DEV_TOOLS = [
     themeColor: "#0f766e",
     backgroundColor: "#020617",
   },
+  {
+    slug: "passforge",
+    key: "passforge",
+    title: "Passforge",
+    description:
+      "Turn artwork into pixel-perfect Apple Wallet PNG assets (@2x/@3x) and download a ZIP for Pass Designer.",
+    iconBase: "tool-passforge",
+    themeColor: "#0e7490",
+    backgroundColor: "#020617",
+  },
 ] as const;
 
-export const PASSFORGE_URL = "https://api.sagan.dev/";
+// Passforge processing API (Rust service on vps-ovh, CORS enabled for sagan.dev). The UI lives in this app.
+export const PASSFORGE_API_URL = "https://api.sagan.dev";
 
 export type DevToolSlug = (typeof DEV_TOOLS)[number]["slug"];
 
