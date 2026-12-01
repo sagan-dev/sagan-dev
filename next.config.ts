@@ -26,6 +26,7 @@ const ContentSecurityPolicy = `
     https://*.contentsquare.net
     https://challenges.cloudflare.com
     https://api.sagan.eu
+    https://api.sagan.dev
     https://cloudflareinsights.com;
   frame-src https://challenges.cloudflare.com https://cal.sagan.dev;
   worker-src 'self' blob:;
