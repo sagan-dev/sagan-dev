@@ -70,10 +70,18 @@ const nextConfig: NextConfig = {
       "", "/pl",
       ...prefixes.flatMap((prefix) => ["/privacy", "/support"].map((sub) => `${prefix}${sub}`)),
     ];
-    return pages.map((page) => ({
-      source: `/apps/standup${page}`,
-      destination: `/apps/standup${page}/index.html`,
-    }));
+    // ePodpis: Polish-only static pages in public/apps/epodpis.
+    const epodpisPages = ["", "/privacy", "/terms", "/support"];
+    return [
+      ...pages.map((page) => ({
+        source: `/apps/standup${page}`,
+        destination: `/apps/standup${page}/index.html`,
+      })),
+      ...epodpisPages.map((page) => ({
+        source: `/apps/epodpis${page}`,
+        destination: `/apps/epodpis${page}/index.html`,
+      })),
+    ];
   },
   async headers() {
     return [
