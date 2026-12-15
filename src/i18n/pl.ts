@@ -132,10 +132,10 @@ export const pl: Translations = {
         company: "Własny produkt",
         period: "2026 - Obecnie",
         description:
-          "Natywna aplikacja na iPhone'a do podpisywania dokumentów PDF i XML polskim e-dowodem (warstwa NFC), bez dodatkowego czytnika. Zaprojektowana i zbudowana od początku do końca: komunikacja z kartą przez NFC, podpisy PAdES i XAdES akceptowane przez walidator gov.pl, znakowanie czasem i weryfikacja podpisów.",
-        technologies: ["Swift", "SwiftUI", "Core NFC", "PAdES/XAdES", "CMS", "TSA"],
+          "Natywna aplikacja na iPhone'a do podpisywania dokumentów PDF polskim e-dowodem (warstwa NFC), bez dodatkowego czytnika. Zaprojektowana i zbudowana od początku do końca: komunikacja z kartą przez NFC, podpisy PAdES akceptowane przez walidator gov.pl, znakowanie czasem i weryfikacja podpisów.",
+        technologies: ["Swift", "SwiftUI", "Core NFC", "PAdES", "CMS", "TSA"],
         impact: [
-          "Podpisuje dokumenty PDF i XML po przyłożeniu dowodu do iPhone'a",
+          "Podpisuje dokumenty PDF po przyłożeniu dowodu do iPhone'a",
           "Podgląd dokumentu i czytanie na głos przed podpisem",
           "Sprawdza istniejące podpisy; wersja na Maca wkrótce",
         ],

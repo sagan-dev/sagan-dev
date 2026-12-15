@@ -130,10 +130,10 @@ export const en = {
         company: "Personal product",
         period: "2026 - Present",
         description:
-          "Native iPhone app for signing PDF and XML documents with the Polish e-ID card (NFC layer), with no extra card reader. Designed and built end to end: the NFC communication with the card, PAdES and XAdES signatures accepted by the gov.pl validator, timestamping and signature verification.",
-        technologies: ["Swift", "SwiftUI", "Core NFC", "PAdES/XAdES", "CMS", "TSA"],
+          "Native iPhone app for signing PDF documents with the Polish e-ID card (NFC layer), with no extra card reader. Designed and built end to end: the NFC communication with the card, PAdES signatures accepted by the gov.pl validator, timestamping and signature verification.",
+        technologies: ["Swift", "SwiftUI", "Core NFC", "PAdES", "CMS", "TSA"],
         impact: [
-          "Signs PDF and XML documents by holding the ID card to the iPhone",
+          "Signs PDF documents by holding the ID card to the iPhone",
           "Document preview and read-aloud before signing",
           "Checks existing signatures; Mac version coming soon",
         ],
