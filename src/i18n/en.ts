@@ -11,7 +11,7 @@ export const en = {
   },
   profile: {
     title: "Profile",
-    bio: "Experienced Software Engineer specializing in cloud-native integration platforms and API ecosystems. Strong expertise in Web Apps, Commerce, GraphQL Federation, CIAM, and secure service-to-service communication, with hands-on experience in Node.js, TypeScript, and Azure/AWS. Proven ability to translate complex business requirements into scalable, well-governed technical solutions while collaborating effectively across teams.",
+    bio: "Experienced Software Engineer specializing in cloud-native integration platforms and API ecosystems. Strong expertise in Web Apps, Commerce, GraphQL Federation, CIAM, and secure service-to-service communication, with hands-on experience in Node.js, TypeScript, and Azure/AWS. Proven ability to translate complex business requirements into scalable, well-governed technical solutions while collaborating effectively across teams. Alongside client work, I build my own products: Cardevo (digital loyalty cards in Apple Wallet and Google Wallet) and ePodpis (document signing with the Polish e-ID card on iPhone).",
     highlights: [
       {
         title: "GraphQL Federation",
@@ -121,8 +121,46 @@ export const en = {
         ],
         url: "/apps/standup",
         urlLabel: "Standup: IKEA IDÅSEN desk app for Mac",
-        storeUrl: "https://apps.apple.com/us/app/standup-desk-remote-control/id6817507284?mt=12",
-        storeLabel: "Download on the Mac App Store",
+        stores: [
+          { url: "https://apps.apple.com/us/app/standup-desk-remote-control/id6817507284?mt=12", label: "Download on the Mac App Store", badge: "/badges/mac-app-store-en.svg", kind: "apple" },
+        ],
+      },
+      {
+        title: "ePodpis",
+        company: "Personal product",
+        period: "2026 - Present",
+        description:
+          "Native iPhone app for signing PDF documents with the Polish e-ID card (NFC layer), with no extra card reader. Designed and built end to end: the NFC communication with the card, PAdES signatures accepted by the gov.pl validator, timestamping and signature verification.",
+        technologies: ["Swift", "SwiftUI", "Core NFC", "PAdES", "CMS", "TSA"],
+        impact: [
+          "Signs PDF documents by holding the ID card to the iPhone",
+          "Document preview and read-aloud before signing",
+          "Checks existing signatures; Mac version coming soon",
+        ],
+        url: "https://epodpis.app",
+        urlLabel: "Visit epodpis.app",
+        stores: [
+          { url: "https://apps.apple.com/us/app/epodpis/id6846711254", label: "Download on the App Store", badge: "/badges/app-store-en.svg", kind: "apple" },
+        ],
+      },
+      {
+        title: "Cardevo",
+        company: "Cardevo",
+        period: "2026 - Present",
+        description:
+          "Digital loyalty cards (stamps, points, coupons, passes, gift vouchers, tickets) in Apple Wallet and Google Wallet for local businesses. Includes a card design studio, a web app, the Cardevo Obsługa staff app (scanning, stamping) and an App Clip for orders.",
+        technologies: [".NET", "PostgreSQL", "Next.js", "React Native/Expo", "Swift (App Clip)", "Apple Wallet/Google Wallet API"],
+        impact: [
+          "Cards added to the customer's phone wallet and updated automatically",
+          "Staff app: QR scan, stamps, rewards, with protection against double entries",
+          "Several venues on one account",
+        ],
+        url: "https://cardevo.pl",
+        urlLabel: "Visit cardevo.pl",
+        stores: [
+          { url: "https://apps.apple.com/us/app/id6839142044", label: "Download on the App Store", badge: "/badges/app-store-en.svg", kind: "apple" },
+          { url: "https://play.google.com/store/apps/details?id=pl.cardevo.staff&hl=en", label: "Get it on Google Play", badge: "/badges/google-play-en.png", kind: "google" },
+        ],
       },
       {
         title: "Global Commerce GraphQL Federation",
@@ -208,44 +246,38 @@ export const en = {
     title: "Skills & Expertise",
     categories: [
       {
-        category: "Core Technologies",
-        skills: [
-          { name: "TypeScript & Node.js", level: 95 },
-          { name: "GraphQL", level: 90 },
-          { name: "React.js", level: 85 },
-          { name: "SQL", level: 85 },
-        ],
+        category: "Architecture & APIs",
+        skills: ["GraphQL Federation (Apollo)", "API governance", "Integration architecture", "Event-driven (EventBridge)", "Technical design / ADR"],
       },
       {
-        category: "Cloud & Infrastructure",
-        skills: [
-          { name: "Azure", level: 88 },
-          { name: "AWS", level: 85 },
-          { name: "Docker & Kubernetes", level: 80 },
-          { name: "Git", level: 90 },
-        ],
+        category: "Backend",
+        skills: ["TypeScript & Node.js", "C# / .NET (ASP.NET Core, EF Core)", "PHP (Adobe Commerce / Magento)", "PostgreSQL", "SQL Server"],
       },
       {
-        category: "Architecture & Security",
-        skills: [
-          { name: "Technical Design", level: 92 },
-          { name: "CIAM & IAM", level: 88 },
-          { name: "Adobe Commerce", level: 90 },
-          { name: "API Governance", level: 87 },
-        ],
+        category: "Web & Mobile",
+        skills: ["React", "Next.js", "SvelteKit", "React Native / Expo", "Swift & SwiftUI (iOS, macOS, App Clips)", "Kotlin (Android)"],
       },
       {
-        category: "Additional",
-        skills: [
-          { name: "C#", level: 75 },
-          { name: "Python & PyTorch", level: 70 },
-        ],
+        category: "Identity & Security",
+        skills: ["CIAM", "OAuth2 / OIDC / PKCE / JWT", "Keycloak", "PKI & e-signature (PAdES, XAdES, CMS, TSA)", "NFC eID"],
+      },
+      {
+        category: "Commerce & Wallet",
+        skills: ["Adobe Commerce", "Medusa", "Apple Wallet & Google Wallet passes", "Stripe"],
+      },
+      {
+        category: "Cloud & Platform",
+        skills: ["Azure", "AWS (Lambda, S3, DynamoDB)", "Docker", "Traefik", "Linux / Proxmox", "GitHub Actions", "Platform engineering"],
+      },
+      {
+        category: "AI Engineering",
+        skills: ["AI agent orchestration (Claude Code, MCP servers)"],
       },
     ],
     languagesTitle: "Languages",
     languages: [
-      { name: "English", level: 95 },
-      { name: "Polish", level: 100 },
+      { name: "Polish", level: "Native" },
+      { name: "English", level: "Professional (C1)" },
     ],
     hobbiesTitle: "Hobbies & Interests",
     hobbies: ["Home Automation", "3D Printing", "Skiing", "Biking", "Sailing", "Squash"],
@@ -367,44 +399,37 @@ export const en = {
       error: "Could not read the TLS certificate for this host.",
     },
   },
-  awards: {
-    title: "Honors & Awards",
+  certifications: {
+    title: "Certifications",
+    credentialLabel: "Credential ID",
     items: [
       {
-        title: "Adobe Certified Expert",
-        issuer: "Adobe",
-        date: "2020",
-        description: "Adobe Commerce Cloud Developer certification",
+        title: "Introduction to Platform Engineering",
+        issuer: "Platform Engineering",
+        date: "Jan 2026",
+        credentialId: "81365e1b-14f5-4ce2-925c-a5373fc3be43",
+        expired: "",
       },
       {
-        title: "Solution Architecture Excellence",
-        issuer: "Heineken",
-        date: "2024",
-        description: "Recognition for outstanding GraphQL Federation architecture design",
+        title: "API Orchestration - Associate",
+        issuer: "Apollo GraphQL",
+        date: "Dec 2025",
+        credentialId: "dfe13711-88bb-46e3-a80c-b625c2964e0c",
+        expired: "",
       },
       {
-        title: "Innovation Award",
-        issuer: "Schneider Electric",
-        date: "2024",
-        description: "Custom web components architecture implementation",
+        title: "Graph Developer - Professional",
+        issuer: "Apollo GraphQL",
+        date: "Jan 2025",
+        credentialId: "20474583-56df-4e54-afae-536d350cafc5",
+        expired: "",
       },
       {
-        title: "Azure Solutions Architect",
-        issuer: "Microsoft",
-        date: "2023",
-        description: "Certified Azure Solutions Architect Expert",
-      },
-      {
-        title: "Team Excellence Award",
-        issuer: "ABB",
-        date: "2022",
-        description: "Outstanding contribution to enterprise platform delivery",
-      },
-      {
-        title: "AWS Certified Developer",
-        issuer: "Amazon Web Services",
-        date: "2022",
-        description: "AWS Certified Developer - Associate",
+        title: "Google Analytics for Beginners",
+        issuer: "Google",
+        date: "Feb 2020",
+        credentialId: "",
+        expired: "Expired Feb 2023",
       },
     ],
   },
@@ -415,8 +440,6 @@ export const en = {
         name: "Mikel Bitson",
         role: "Senior Software Development Manager",
         company: "Hunter Douglas",
-        image:
-          "https://media.licdn.com/dms/image/v2/D5603AQGJSz2bvR1KiA/profile-displayphoto-scale_400_400/B56ZgqP_foHkAg-/0/1753055494219?e=1778716800&v=beta&t=NB23wuei_x7hA9JXCwPx8yYzBskf-_Edsb5aUe9rAek",
         text: "Michal worked with me on an Adobe Commerce headless project and he was a critical resource for the team as we worked to expand the built-in API functionality for our needs. Michal's work is always extremely detailed and done the best possible way. He's continually keeping up with the Adobe Commerce releases and gaining knowledge that ensures his code is current. He worked extremely well with the team, both in code reviews and in meetings. He was able to share a great deal of knowledge during his time with us. If you need a backend developer for any PHP project, especially Adobe Commerce, Michal is a great choice!",
         date: "August 2023",
       },
@@ -424,8 +447,6 @@ export const en = {
         name: "Dex Caffery",
         role: "Applications Engineer",
         company: "Hunter Douglas",
-        image:
-          "https://media.licdn.com/dms/image/v2/C4E03AQFofY4rtS7c0A/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1516834201631?e=1778716800&v=beta&t=kJ3LZLtBbNZjbvBFYBi2vd1HjP2A05ravXOfHqtCYh8",
         text: "I worked with Michal while at Levolor on an Adobe Commerce/PWA Studio project. From day 1 Michal was extremely valuable, being able and willing to solve our more complex needs for the project. Michal understands Adobe Commerce very well, and knows how to implement the highest standards of php code. Michal worked very well in our team, teaching and handling code reviews routinely. There are few people I have worked with that approach the same level of quality as Michals work. I learned a lot from Michal, and would choose him to be a team member on any software project I am on.",
         date: "October 2023",
       },

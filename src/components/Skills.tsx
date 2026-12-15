@@ -39,25 +39,14 @@ export function Skills() {
                 <h3 className="text-xl text-cyan-400 mb-6">
                   {category.category}
                 </h3>
-                <div className="space-y-4">
+                <div className="flex flex-wrap gap-2">
                   {category.skills.map((skill, i) => (
-                    <div key={i}>
-                      <div className="flex justify-between mb-2">
-                        <span className="text-white">{skill.name}</span>
-                        <span className="text-slate-400 text-sm">
-                          {skill.level}%
-                        </span>
-                      </div>
-                      <div className="h-2 bg-slate-700 rounded-full overflow-hidden">
-                        <motion.div
-                          className="h-full bg-gradient-to-r from-cyan-500 to-blue-500 rounded-full"
-                          initial={{ width: 0 }}
-                          whileInView={{ width: `${skill.level}%` }}
-                          viewport={{ once: true }}
-                          transition={{ duration: 1, delay: i * 0.08, ease: "easeOut" }}
-                        />
-                      </div>
-                    </div>
+                    <span
+                      key={i}
+                      className="px-3 py-1.5 text-sm text-white bg-gradient-to-r from-cyan-500/20 to-blue-500/20 rounded-lg border border-cyan-500/30"
+                    >
+                      {skill}
+                    </span>
                   ))}
                 </div>
               </motion.div>
@@ -77,27 +66,14 @@ export function Skills() {
               <h3 className="text-xl text-cyan-400 mb-6">
                   {t.skills.languagesTitle}
                 </h3>
-              <div className="space-y-4">
+              <ul className="space-y-3">
                 {t.skills.languages.map((lang, i) => (
-                  <div key={i}>
-                    <div className="flex justify-between mb-2">
-                      <span className="text-white">{lang.name}</span>
-                      <span className="text-slate-400 text-sm">
-                        {lang.level}%
-                      </span>
-                    </div>
-                    <div className="h-2 bg-slate-700 rounded-full overflow-hidden">
-                      <motion.div
-                        className="h-full bg-gradient-to-r from-cyan-500 to-blue-500 rounded-full"
-                        initial={{ width: 0 }}
-                        whileInView={{ width: `${lang.level}%` }}
-                        viewport={{ once: true }}
-                        transition={{ duration: 1, delay: i * 0.1, ease: "easeOut" }}
-                      />
-                    </div>
-                  </div>
+                  <li key={i} className="flex justify-between gap-4">
+                    <span className="text-white">{lang.name}</span>
+                    <span className="text-slate-400 text-sm">{lang.level}</span>
+                  </li>
                 ))}
-              </div>
+              </ul>
             </motion.div>
 
             <motion.div

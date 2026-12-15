@@ -28,17 +28,24 @@ Defining and governing target architecture for global digital commerce platforms
 - **B2B Commerce Cloud (ABB)**: Microfrontends, $2B+ transactions, 50+ global markets.
 
 ## Technical skills
-- **TypeScript & Node.js** 95%, **GraphQL** 90%, **React.js** 85%, **SQL** 85%
-- **Azure** 88%, **AWS** 85%, **Docker & Kubernetes** 80%, **Git** 90%
-- **Technical Design** 92%, **CIAM/IAM** 88%, **Adobe Commerce** 90%, **API Governance** 87%
-- Also: C#, Python & PyTorch (hobbyist), PHP
+- Architecture & APIs: GraphQL Federation (Apollo), API governance, integration architecture, event-driven (EventBridge), technical design / ADR
+- Backend: TypeScript & Node.js, C# / .NET (ASP.NET Core, EF Core), PHP (Adobe Commerce / Magento), PostgreSQL, SQL Server
+- Web & Mobile: React, Next.js, SvelteKit, React Native / Expo, Swift & SwiftUI (iOS, macOS, App Clips), Kotlin (Android)
+- Identity & Security: CIAM, OAuth2/OIDC/PKCE/JWT, Keycloak, PKI and e-signature (PAdES, XAdES, CMS, TSA), NFC eID
+- Commerce & Wallet: Adobe Commerce, Medusa, Apple Wallet & Google Wallet passes, Stripe
+- Cloud & Platform: Azure, AWS (Lambda, S3, DynamoDB), Docker, Traefik, Linux/Proxmox, GitHub Actions, platform engineering
+- AI engineering: orchestration of AI agents (Claude Code, MCP servers)
+
+## Own products
+- **Cardevo**: digital loyalty cards (stamps, points, coupons, passes, gift vouchers, tickets) in Apple Wallet and Google Wallet for local businesses (cardevo.pl)
+- **ePodpis**: iPhone app for signing PDF documents with the Polish e-ID card over NFC (epodpis.app)
+- **Standup**: macOS menu bar app for sit/stand desks
 
 ## Certifications
-- Adobe Certified Expert (Adobe Commerce Cloud, 2020)
-- Azure Solutions Architect Expert (Microsoft, 2023)
-- AWS Certified Developer – Associate (Amazon, 2022)
-- Solution Architecture Excellence Award (Heineken, 2024)
-- Innovation Award (Schneider Electric, 2024)
+- Introduction to Platform Engineering (Platform Engineering, Jan 2026)
+- API Orchestration – Associate (Apollo GraphQL, Dec 2025)
+- Graph Developer – Professional (Apollo GraphQL, Jan 2025)
+- Google Analytics for Beginners (Google, Feb 2020, expired Feb 2023)
 
 ## Hobbies & personality
 Home automation (Home Assistant enthusiast), 3D printing, skiing, biking, sailing, squash. I genuinely love building things — both in software and at home. I'm methodical but always looking for elegant solutions. I like AI tools a lot and use Claude, ChatGPT, and GitHub Copilot daily.

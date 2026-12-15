@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { Quote } from "lucide-react";
 import { motion } from "framer-motion";
 import { useLanguage } from "@/contexts/LanguageContext";
@@ -39,13 +38,12 @@ export function Recommendations() {
                 className="bg-slate-800/50 border border-slate-700 rounded-xl p-6 hover:border-cyan-500/50 transition-all hover:shadow-lg hover:shadow-cyan-500/10"
               >
                 <div className="flex items-start gap-4 mb-4">
-                  <Image
-                    src={rec.image}
-                    alt={rec.name}
-                    width={64}
-                    height={64}
-                    className="w-16 h-16 rounded-full border-2 border-cyan-500/30"
-                  />
+                  <div
+                    aria-hidden="true"
+                    className="w-16 h-16 shrink-0 rounded-full border-2 border-cyan-500/30 bg-gradient-to-br from-cyan-500/20 to-blue-500/20 flex items-center justify-center text-white text-lg"
+                  >
+                    {rec.name.split(" ").map((w) => w[0]).slice(0, 2).join("")}
+                  </div>
                   <div className="flex-1">
                     <h3 className="text-white">{rec.name}</h3>
                     <p className="text-sm text-cyan-400">{rec.role}</p>

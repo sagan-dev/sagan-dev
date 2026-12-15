@@ -1,13 +1,10 @@
 "use client";
 
-import { Award, Trophy, Star } from "lucide-react";
-import type { LucideIcon } from "lucide-react";
+import { Award } from "lucide-react";
 import { motion } from "framer-motion";
 import { useLanguage } from "@/contexts/LanguageContext";
 
-const icons: LucideIcon[] = [Trophy, Award, Star, Award, Trophy, Star];
-
-export function Awards() {
+export function Certifications() {
   const { t } = useLanguage();
 
   return (
@@ -21,19 +18,17 @@ export function Awards() {
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
           >
-            {t.awards.title}
+            {t.certifications.title}
           </motion.h2>
 
           <motion.div
-            className="grid md:grid-cols-2 lg:grid-cols-3 gap-6"
+            className="grid md:grid-cols-2 lg:grid-cols-2 gap-6"
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
             variants={{ hidden: {}, visible: { transition: { staggerChildren: 0.08 } } }}
           >
-            {t.awards.items.map((award, index) => {
-              const Icon = icons[index];
-              return (
+            {t.certifications.items.map((award, index) => (
               <motion.div
                 key={index}
                 variants={{
@@ -45,12 +40,12 @@ export function Awards() {
                     transition: { duration: 0.4, ease: [0.34, 1.56, 0.64, 1] },
                   },
                 }}
-                className="group bg-slate-800/50 border border-slate-700 rounded-xl p-6 hover:border-cyan-500/50 transition-all hover:shadow-lg hover:shadow-cyan-500/10"
+                className={`group bg-slate-800/50 border border-slate-700 rounded-xl p-6 hover:border-cyan-500/50 transition-all hover:shadow-lg hover:shadow-cyan-500/10 ${award.expired ? "opacity-60" : ""}`}
               >
                 <div className="flex flex-col h-full">
                   <div className="flex items-start gap-4 mb-4">
                     <div className="p-3 bg-gradient-to-br from-cyan-500/20 to-blue-500/20 rounded-lg group-hover:from-cyan-500/30 group-hover:to-blue-500/30 transition-colors">
-                      <Icon className="w-6 h-6 text-cyan-400" />
+                      <Award className="w-6 h-6 text-cyan-400" />
                     </div>
                     <div className="flex-1">
                       <h3 className="text-white mb-1">{award.title}</h3>
@@ -61,12 +56,17 @@ export function Awards() {
                       </div>
                     </div>
                   </div>
-                  <p className="text-sm text-slate-300 mt-auto">
-                    {award.description}
-                  </p>
+                  {award.expired && (
+                    <p className="text-sm text-slate-400 mt-auto">{award.expired}</p>
+                  )}
+                  {award.credentialId && (
+                    <p className="text-xs text-slate-500 mt-auto break-all">
+                      {t.certifications.credentialLabel}: {award.credentialId}
+                    </p>
+                  )}
                 </div>
               </motion.div>
-            );})}
+            ))}
           </motion.div>
         </div>
       </div>

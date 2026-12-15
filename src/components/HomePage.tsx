@@ -5,7 +5,7 @@ import { Profile } from "@/components/Profile";
 import { Experience } from "@/components/Experience";
 import { Projects } from "@/components/Projects";
 import { Skills } from "@/components/Skills";
-import { Awards } from "@/components/Awards";
+import { Certifications } from "@/components/Certifications";
 import { Recommendations } from "@/components/Recommendations";
 import { Contact } from "@/components/Contact";
 import { ContactForm } from "@/components/ContactForm";
@@ -38,7 +38,7 @@ export function HomePage({ schemaJson }: HomePageProps) {
           <Experience />
           <Projects />
           <Skills />
-          <Awards />
+          <Certifications />
           <Recommendations />
           <Contact />
         </div>
