@@ -1,11 +1,11 @@
 "use client";
 
-import { ArrowUpDown, ExternalLink, GitBranch, Users, Zap } from "lucide-react";
+import { ArrowUpDown, ExternalLink, FileSignature, GitBranch, Users, Wallet, Zap } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { motion } from "framer-motion";
 import { useLanguage } from "@/contexts/LanguageContext";
 
-const icons: LucideIcon[] = [ArrowUpDown, GitBranch, Users, Zap, ExternalLink, GitBranch, Zap];
+const icons: LucideIcon[] = [ArrowUpDown, FileSignature, Wallet, GitBranch, Users, Zap, ExternalLink, GitBranch, Zap];
 
 export function Projects() {
   const { t } = useLanguage();
@@ -88,8 +88,8 @@ export function Projects() {
                   ))}
                 </div>
 
-                {(project.url || project.storeUrl) && (
-                  <div className="flex flex-wrap items-center gap-x-6 gap-y-2 mt-4">
+                {(project.url || project.stores) && (
+                  <div className="flex flex-wrap items-center gap-x-6 gap-y-3 mt-4">
                     {project.url && (
                       <a
                         href={project.url}
@@ -98,18 +98,23 @@ export function Projects() {
                         {project.urlLabel} →
                       </a>
                     )}
-                    {project.storeUrl && (
+                    {project.stores?.map((store) => (
                       <a
-                        href={project.storeUrl}
+                        key={store.url}
+                        href={store.url}
                         target="_blank"
                         // No "noreferrer": App Store Connect counts installs by web referrer (sagan.dev).
                         rel="noopener"
-                        className="inline-flex items-center gap-1 text-sm text-cyan-400 hover:text-cyan-300 transition-colors"
+                        className="inline-flex items-center"
                       >
-                        {project.storeLabel}
-                        <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img
+                          src={store.badge}
+                          alt={store.label}
+                          className={store.kind === "google" ? "h-[60px] w-auto -my-[10px]" : "h-10 w-auto"}
+                        />
                       </a>
-                    )}
+                    ))}
                   </div>
                 )}
               </motion.div>
