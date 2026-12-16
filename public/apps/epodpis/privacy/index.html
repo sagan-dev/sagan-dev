@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Polityka prywatności – ePodpis</title>
+<meta name="description" content="Polityka prywatności aplikacji ePodpis: brak kont, analityki i reklam; dokumenty, CAN i PIN2 zostają w telefonie.">
+<link rel="canonical" href="https://sagan.dev/apps/epodpis/privacy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="sagan.dev">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="Polityka prywatności – ePodpis">
+<meta property="og:description" content="Polityka prywatności aplikacji ePodpis: brak kont, analityki i reklam; dokumenty, CAN i PIN2 zostają w telefonie.">
+<meta property="og:url" content="https://sagan.dev/apps/epodpis/privacy/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1f6bff">
+<link rel="stylesheet" href="/apps/epodpis/style.css?v=1">
+</head>
+<body class="">
+<!-- SZKIC DO AKCEPTACJI MICHAŁA: treść do zatwierdzenia przed publikacją. Znaczniki [DO DECYZJI…] / [DO SPRAWDZENIA…] do usunięcia po akceptacji; usunąć też meta robots noindex. -->
+<header class="site"><div class="wrap">
+  <a class="brand" href="/apps/epodpis/"><span class="logo">ePodpis</span></a>
+  <nav class="main" aria-label="Główna">
+    <a href="/apps/epodpis/privacy/">Prywatność</a>
+    <a href="/apps/epodpis/terms/">Regulamin</a>
+    <a href="/apps/epodpis/support/">Wsparcie</a>
+  </nav>
+</div></header>
+
+<main>
+<div class="wrap"><article class="doc"><h1>Polityka prywatności</h1><p class="meta">Obowiązuje od: dzień publikacji</p>
+<p class="draft"><strong>Szkic do akceptacji.</strong> Treść nie jest jeszcze zatwierdzona i może się zmienić.</p>
+<p class="note"><strong>W skrócie:</strong> ePodpis nie ma kont, analityki ani reklam, a my nie prowadzimy serwerów dla aplikacji. Dokumenty, CAN, PIN2 i dane z dowodu zostają w Twoim telefonie. Do sieci aplikacja łączy się tylko po to, by dodać do podpisu znacznik czasu i potwierdzenie ważności certyfikatu.</p>
+<h2>Kto odpowiada</h2>
+<p>ePodpis tworzy Michał Sagan (sagan.dev). Kontakt: <a aria-label="Adres e-mail" class="email-pending" data-contact="email" href="https://sagan.dev/#contact">e-mail</a>.</p>
+<h2>Co aplikacja robi z danymi</h2>
+<ul>
+<li><strong>Dowód osobisty (NFC).</strong> Aplikacja łączy się z dowodem przez bezpieczny kanał (PACE) z użyciem numeru CAN, odczytuje certyfikat podpisu osobistego i prosi kartę o podpis. Certyfikat zawiera Twoje imię, nazwisko i numer PESEL – tak samo jak przy każdym podpisie osobistym, trafia on do podpisanego dokumentu, bo bez niego odbiorca nie sprawdzi podpisu.</li>
+<li><strong>CAN i PIN2.</strong> Jeśli zgodzisz się na ich zapamiętanie, są zaszyfrowane kluczem przechowywanym w sprzętowym sejfie telefonu (Secure Enclave w iPhonie, StrongBox w Androidzie) i odblokowywane tylko Twoją biometrią. Nie trafiają do kopii zapasowych ani do chmury. Na Androidzie PIN2 jest zapamiętywany tylko na telefonach spełniających warunki bezpieczeństwa sprzętu. Możesz je usunąć w ustawieniach aplikacji; po zmianie odcisków lub twarzy w telefonie są usuwane automatycznie.</li>
+<li><strong>Biometria.</strong> Face ID / Touch ID / odcisk palca obsługuje system telefonu. Aplikacja nie ma dostępu do danych biometrycznych – dostaje tylko informację „potwierdzono” lub „nie”.</li>
+<li><strong>Dokumenty.</strong> PDF-y są przetwarzane w telefonie. Nie wysyłamy ich nigdzie. Do znacznika czasu wysyłany jest wyłącznie skrót kryptograficzny podpisu, z którego nie da się odtworzyć treści dokumentu.</li>
+<li><strong>Połączenia sieciowe po podpisie:</strong>
+<ul>
+<li>Sectigo (timestamp.sectigo.com) – kwalifikowany znacznik czasu; wysyłany jest skrót podpisu.</li>
+<li>MSWiA (e-dowod.gov.pl) i Sectigo – sprawdzenie, czy certyfikaty nie zostały unieważnione (OCSP/CRL); wysyłany jest numer seryjny certyfikatu.</li>
+<li>Google (android.googleapis.com, tylko Android) – pobranie publicznej listy unieważnionych kluczy sprzętowych przy zapamiętywaniu PIN2; nie są wysyłane żadne Twoje dane.</li>
+</ul>
+Te podmioty widzą adres IP telefonu i przetwarzają zapytania na własnych zasadach jako odrębni administratorzy.</li>
+<li><strong>Diagnostyka.</strong> Aplikacja może wygenerować raport techniczny do skopiowania, bez danych osobowych, CAN i PIN2. Udostępniasz go tylko Ty.</li>
+</ul>
+<h2>Czego nie robimy</h2>
+<p>Nie zbieramy, nie sprzedajemy i nie udostępniamy danych osobowych; brak analityki, reklam, śledzenia, SDK firm trzecich do raportowania awarii; brak kont i naszych serwerów.</p>
+<h2>RODO</h2>
+<p>Po naszej stronie nie ma przetwarzania danych osobowych. Pytania: <a aria-label="Adres e-mail" class="email-pending" data-contact="email" href="https://sagan.dev/#contact">e-mail</a>.</p>
+<h2>Zmiany polityki</h2>
+<p>Zmiany publikujemy na tej stronie z datą.</p></article></div>
+</main>
+
+<footer class="site"><div class="wrap">
+  <div>Stworzone przez <a href="https://sagan.dev">Michała Sagana</a> · <a href="https://sagan.dev">sagan.dev</a></div>
+  <div><a href="/apps/epodpis/privacy/">Prywatność</a> · <a href="/apps/epodpis/terms/">Regulamin</a> · <a href="/apps/epodpis/support/">Wsparcie</a></div>
+  <div style="flex-basis:100%;font-size:13px">ePodpis nie jest aplikacją rządową i nie jest powiązany z Ministerstwem Cyfryzacji ani MSWiA.</div>
+</div></footer>
+
+<script src="/apps/epodpis/contact.js" defer></script>
+</body>
+</html>
