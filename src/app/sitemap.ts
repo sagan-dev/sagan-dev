@@ -11,6 +11,13 @@ const STANDUP_PAGES = [
   { en: "/privacy", priority: 0.4, lastModified: "2026-10-02" },
 ];
 
+// 418 Teapot: English-only static pages in public/apps/teapot (keep in sync with next.config.ts).
+const TEAPOT_PAGES = [
+  { path: "", priority: 0.9, lastModified: "2026-12-16" },
+  { path: "/support", priority: 0.6, lastModified: "2026-12-16" },
+  { path: "/privacy", priority: 0.4, lastModified: "2026-12-16" },
+];
+
 const STANDUP_LANGS = [
   "pl", "ar", "ca", "cs", "da", "de", "el", "es", "es-mx", "fi", "fr", "fr-ca", "he", "hi", "hr",
   "hu", "id", "it", "ja", "ko", "ms", "nb", "nl", "pt-br", "pt-pt", "ro", "ru", "sk", "sv", "th",
@@ -85,6 +92,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     ...homeEntries,
     ...subEntries,
+    ...TEAPOT_PAGES.map((page) => ({
+      url: `https://sagan.dev/apps/teapot${page.path}`,
+      lastModified: page.lastModified,
+      changeFrequency: "monthly" as const,
+      priority: page.priority,
+    })),
     ...DEV_TOOLS.map((tool) => ({
       url: `https://sagan.dev/dev-tool/${tool.slug}`,
       lastModified: now,

@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>418 Teapot – Native HTTP Client for Mac and iPad, built on .http files</title>
+<meta name="description" content="418 Teapot is a native, open-source HTTP client for macOS and iPadOS. Requests live in plain JetBrains-compatible .http files next to your code. Free, Apache 2.0.">
+<link rel="canonical" href="https://sagan.dev/apps/teapot">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="sagan.dev">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="418 Teapot – a native HTTP client for Mac and iPad">
+<meta property="og:description" content="Open-source HTTP client built on plain .http files. JetBrains HTTP Client format, environments, native SwiftUI with Liquid Glass.">
+<meta property="og:url" content="https://sagan.dev/apps/teapot">
+<meta property="og:image" content="https://sagan.dev/apps/teapot/assets/m1.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1000">
+<meta property="og:image:alt" content="418 Teapot on macOS: a list of .http files, the request editor with Run buttons in the gutter and a formatted JSON response">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="418 Teapot – a native HTTP client for Mac and iPad">
+<meta name="twitter:description" content="Open-source HTTP client built on plain .http files. JetBrains HTTP Client format, environments, native SwiftUI with Liquid Glass.">
+<meta name="twitter:image" content="https://sagan.dev/apps/teapot/assets/m1.jpg">
+<meta name="twitter:image:alt" content="418 Teapot on macOS: a list of .http files, the request editor with Run buttons in the gutter and a formatted JSON response">
+<meta name="theme-color" content="#0b1120">
+<link rel="icon" type="image/svg+xml" href="/apps/teapot/assets/icon.svg">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "418 Teapot",
+  "alternateName": "Teapot HTTP Client",
+  "description": "A native, open-source HTTP client for macOS and iPadOS that works with plain JetBrains-compatible .http files kept next to your code.",
+  "operatingSystem": "macOS 26 or later",
+  "applicationCategory": "DeveloperApplication",
+  "isAccessibleForFree": true,
+  "license": "https://www.apache.org/licenses/LICENSE-2.0",
+  "inLanguage": "en",
+  "url": "https://sagan.dev/apps/teapot",
+  "image": "https://sagan.dev/apps/teapot/assets/icon.svg",
+  "screenshot": "https://sagan.dev/apps/teapot/assets/m1.jpg",
+  "sameAs": ["https://github.com/sagan-dev/teapot"],
+  "author": {"@type": "Person", "name": "Michal Sagan", "url": "https://sagan.dev"},
+  "publisher": {"@type": "Person", "name": "Michal Sagan", "url": "https://sagan.dev"}
+}</script>
+<link rel="stylesheet" href="/apps/teapot/style.css?v=1">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="teapot" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 29h30c0 11-6 20-15 20s-15-9-15-20z"/><path d="M21 29c1-5 5-8 11-8s10 3 11 8"/><path d="M32 21v-3"/><path d="M17.5 34C12 33 9 29 7.5 24"/><path d="M46.5 32c5-1 8.5 1.5 8.5 5.5s-3.5 7-9.5 7.5"/><path d="M23 53h18"/></g></symbol>
+  <symbol id="github" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></symbol>
+</svg>
+<header class="site"><div class="wrap">
+  <a class="brand" href="/apps/teapot"><svg aria-hidden="true"><use href="#teapot"/></svg><span>418 Teapot</span></a>
+  <nav class="main" aria-label="Main">
+    <a class="hide-sm" href="#features">Features</a>
+    <a class="hide-sm" href="#http-files">.http files</a>
+    <a href="/apps/teapot/privacy">Privacy</a>
+    <a href="/apps/teapot/support">Support</a>
+    <a href="https://github.com/sagan-dev/teapot">GitHub</a>
+  </nav>
+</div></header>
+<main>
+<div class="wrap">
+<section class="hero">
+  <div class="emblem"><svg aria-hidden="true"><use href="#teapot"/></svg></div>
+  <p class="kicker">HTTP/1.1 418 I'm a teapot</p>
+  <h1><span class="num">418</span> Teapot</h1>
+  <p class="sub">A native HTTP client for Mac and iPad, built on plain <code>.http</code> files that live next to your code.</p>
+  <div class="btns">
+    <a class="btn primary" href="https://github.com/sagan-dev/teapot"><svg aria-hidden="true"><use href="#github"/></svg>Source code on GitHub</a>
+    <span class="btn" aria-disabled="true">Mac App Store – coming soon</span>
+  </div>
+  <p class="facts">Free and open source · Apache 2.0 · macOS 26 or newer · No account, no tracking</p>
+  <figure class="shot">
+    <picture><source srcset="/apps/teapot/assets/m1.webp" type="image/webp"><img src="/apps/teapot/assets/m1.jpg" width="1600" height="1000" fetchpriority="high" alt="418 Teapot on macOS: a sidebar with .http files and their requests, the editor with syntax highlighting and Run buttons in the gutter, and the response pane with status 200 OK and formatted JSON"></picture>
+    <figcaption>The current macOS build: <code>.http</code> files in the sidebar, the editor with a Run gutter and the response viewer.</figcaption>
+  </figure>
+</section>
+
+<section id="name">
+  <div class="card name">
+    <div class="code418" aria-hidden="true">418</div>
+    <div>
+      <h2>Why “418 Teapot”?</h2>
+      <p><strong>418 I'm a teapot</strong> is an HTTP status code from <a href="https://www.rfc-editor.org/rfc/rfc2324">RFC 2324</a>, the Hyper Text Coffee Pot Control Protocol: an April Fools' specification from 1998 in which a teapot politely refuses to brew coffee. It never made it into real servers as a standard, but developers kept it alive as one of the web's favourite in-jokes.</p>
+      <p>An app whose whole job is sending requests and reading status codes deserved a name from that list. And it brews.</p>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <h2>What it does</h2>
+  <p class="lead">Teapot is in active development. Here is what works today, what is being built right now and what is planned. Nothing below is marked done unless it is in the current build.</p>
+  <div class="legend"><span class="tag done">Done</span><span class="tag wip">In progress</span><span class="tag soon">Coming</span></div>
+  <div class="grid">
+<div class="card"><span class="tag done">Done</span><h3>JetBrains <code>.http</code> format</h3><p>Open the same <code>.http</code> files you use in IntelliJ IDEA or other JetBrains IDEs: <code>###</code> separators, <code># @name</code>, variables, dynamic values like <code>{{$uuid}}</code> and request bodies from files.</p></div>
+<div class="card"><span class="tag done">Done</span><h3>Environments</h3><p>Switch between environments from <code>http-client.env.json</code>, with private values kept in <code>http-client.private.env.json</code> that you leave out of git.</p></div>
+<div class="card"><span class="tag done">Done</span><h3>Editor with a Run gutter</h3><p>Syntax-highlighted editor with a Run button next to every request. Your files stay plain text, so diffs and code review keep working.</p></div>
+<div class="card"><span class="tag done">Done</span><h3>Response viewer</h3><p>Status, time and size at a glance. Pretty-printed JSON, response headers and the raw response.</p></div>
+<div class="card"><span class="tag done">Done</span><h3>Copy as cURL</h3><p>Turn any request into a <code>curl</code> command for the terminal, a bug report or a colleague.</p></div>
+<div class="card"><span class="tag done">Done</span><h3>Native, not a web view</h3><p>Built with Swift and SwiftUI for macOS 26, with Liquid Glass. Starts fast and feels like a Mac app.</p></div>
+<div class="card"><span class="tag wip">In progress</span><h3>JavaScript scripts</h3><p>Pre-request <code>&lt; {% %}</code> and response-handler <code>&gt; {% %}</code> scripts with the JetBrains <code>client</code>, <code>request</code> and <code>response</code> objects.</p></div>
+<div class="card"><span class="tag wip">In progress</span><h3>Tests</h3><p><code>client.test</code> and <code>client.assert</code>, with a Tests panel showing what passed and failed, and a Console.</p></div>
+<div class="card"><span class="tag wip">In progress</span><h3>Loops over arrays</h3><p>Set an array variable and the request runs once per element, the same way the JetBrains HTTP Client does it.</p></div>
+<div class="card"><span class="tag soon">Coming</span><h3>OpenAPI collections</h3><p>Several OpenAPI specs side by side, search across operations and a form view generated from the spec, with “Open as .http”.</p></div>
+<div class="card"><span class="tag soon">Coming</span><h3>Variables and Keychain secrets</h3><p>See where every value comes from, and keep tokens and passwords in the macOS Keychain instead of a file.</p></div>
+<div class="card"><span class="tag soon">Coming</span><h3>OIDC and JWT inspector</h3><p>OAuth 2 / OpenID Connect sign-in flows and a decoder for the tokens you get back.</p></div>
+<div class="card"><span class="tag soon">Coming</span><h3>Import from cURL and Postman</h3><p>Paste a <code>curl</code> command or bring a Postman collection and its environments, and get <code>.http</code> files.</p></div>
+<div class="card"><span class="tag soon">Coming</span><h3>Data-driven runs</h3><p>Run a request for every row of a CSV file or a Numbers table.</p></div>
+<div class="card"><span class="tag soon">Coming</span><h3>iPad with git repositories</h3><p>An iPadOS app that opens your requests straight from a git repository.</p></div>
+  </div>
+</section>
+
+<section id="http-files">
+  <h2>Your requests are just files</h2>
+  <p class="lead">No workspace in someone else's cloud and no export step. Requests are plain text in your project's repository, so they are versioned, reviewed and shared like the rest of your code.</p>
+  <div class="two">
+<pre class="code" aria-label="Example .http file"><span class="file">api/tea.http</span><span class="c">### Brew a pot of tea</span>
+<span class="c"># @name brew</span>
+<span class="m">POST</span> <span class="v">{{baseUrl}}</span>/pots
+<span class="h">Content-Type</span>: application/json
+<span class="h">Authorization</span>: Bearer <span class="v">{{token}}</span>
+
+{
+  <span class="s">"tea"</span>: <span class="s">"Earl Grey"</span>,
+  <span class="s">"temperature"</span>: <span class="n">95</span>,
+  <span class="s">"id"</span>: <span class="s">"<span class="v">{{$uuid}}</span>"</span>
+}
+
+<span class="kw">&gt; {%</span>
+  client.test(<span class="s">"brewed"</span>, () =&gt; {
+    client.assert(response.status === <span class="n">201</span>);
+  });
+<span class="kw">%}</span>
+
+<span class="c">### Ask for coffee anyway</span>
+<span class="m">GET</span> <span class="v">{{baseUrl}}</span>/coffee</pre>
+<div>
+<pre class="code" aria-label="Example http-client.env.json file"><span class="file">api/http-client.env.json</span>{
+  <span class="s">"dev"</span>: {
+    <span class="s">"baseUrl"</span>: <span class="s">"http://localhost:8080"</span>
+  },
+  <span class="s">"prod"</span>: {
+    <span class="s">"baseUrl"</span>: <span class="s">"https://api.example.com"</span>
+  }
+}</pre>
+<p class="code-note">Secrets such as <code>token</code> go into <code>http-client.private.env.json</code>, which you keep out of git. The <code>&gt; {% %}</code> response script is part of the scripting work that is in progress.</p>
+</div>
+  </div>
+</section>
+
+<section id="open-source">
+  <h2>Open source</h2>
+  <div class="two">
+    <div class="card"><h3>Apache 2.0, on GitHub</h3><p>The full source code is on <a href="https://github.com/sagan-dev/teapot">github.com/sagan-dev/teapot</a> under the Apache License 2.0. Bug reports, ideas and pull requests are welcome in the <a href="https://github.com/sagan-dev/teapot/issues">issue tracker</a>.</p></div>
+    <div class="card"><h3>Requirements</h3><ul class="clean">
+      <li>macOS 26 or newer</li>
+      <li>iPadOS 26 version: coming</li>
+      <li>Mac App Store release: coming soon</li>
+    </ul></div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Follow the brew</h2>
+  <p class="lead">Star the repository to follow development, or build it yourself with Xcode.</p>
+  <div class="btns"><a class="btn primary" href="https://github.com/sagan-dev/teapot"><svg aria-hidden="true"><use href="#github"/></svg>sagan-dev/teapot on GitHub</a></div>
+  <p class="more">Questions? See the <a href="/apps/teapot/support">support page</a>.</p>
+</section>
+</div>
+</main>
+<footer class="site"><div class="wrap">
+  <div>Made by <a href="https://sagan.dev">Michal Sagan</a> · <a href="https://sagan.dev">sagan.dev</a></div>
+  <div><a href="/apps/teapot/privacy">Privacy</a> · <a href="/apps/teapot/support">Support</a> · <a href="https://github.com/sagan-dev/teapot">GitHub</a></div>
+  <div style="flex-basis:100%;font-size:13px">418 Teapot is an independent project and is not affiliated with JetBrains or Postman. Product names are used only to describe compatibility.</div>
+</div></footer>
+</body>
+</html>

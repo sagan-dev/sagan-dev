@@ -172,10 +172,10 @@ export const en = {
         impact: [
           "Requests live as plain .http files next to the code, not in a cloud account",
           "Compatible with the JetBrains HTTP Client format, scripts and loops",
-          "Open source under Apache 2.0, in active development",
+          "Open source under Apache 2.0 on GitHub (sagan-dev/teapot), in active development",
         ],
-        url: "https://github.com/sagan-dev/teapot",
-        urlLabel: "Source code on GitHub",
+        url: "/apps/teapot",
+        urlLabel: "418 Teapot: HTTP client for Mac",
       },
       {
         title: "Global Commerce GraphQL Federation",

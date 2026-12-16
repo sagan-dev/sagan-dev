@@ -174,10 +174,10 @@ export const pl: Translations = {
         impact: [
           "Requesty to zwykłe pliki .http obok kodu, a nie konto w chmurze",
           "Zgodny z formatem JetBrains HTTP Client, skryptami i pętlami",
-          "Open source na licencji Apache 2.0, w aktywnym rozwoju",
+          "Open source na licencji Apache 2.0 na GitHubie (sagan-dev/teapot), w aktywnym rozwoju",
         ],
-        url: "https://github.com/sagan-dev/teapot",
-        urlLabel: "Kod źródłowy na GitHubie",
+        url: "/apps/teapot",
+        urlLabel: "418 Teapot: klient HTTP na Maca",
       },
       {
         title: "Globalna GraphQL Federation dla Commerce",
