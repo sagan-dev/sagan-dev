@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support – 418 Teapot</title>
+<meta name="description" content="Support and FAQ for 418 Teapot, the HTTP client for Mac and iPad: requirements, environments and secrets, JetBrains .http compatibility, pricing and source code.">
+<link rel="canonical" href="https://sagan.dev/apps/teapot/support">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="sagan.dev">
+<meta property="og:title" content="Support – 418 Teapot">
+<meta property="og:description" content="Support and FAQ for 418 Teapot, the HTTP client for Mac and iPad.">
+<meta property="og:url" content="https://sagan.dev/apps/teapot/support">
+<meta property="og:image" content="https://sagan.dev/apps/teapot/assets/m1.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0b1120">
+<link rel="icon" type="image/svg+xml" href="/apps/teapot/assets/icon.svg">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What do I need to run 418 Teapot?", "acceptedAnswer": {"@type": "Answer", "text": "A Mac with macOS 26 or newer. An iPadOS 26 version is planned."}},
+    {"@type": "Question", "name": "Where are my environments and secrets stored?", "acceptedAnswer": {"@type": "Answer", "text": "Environments are read from http-client.env.json next to your .http files. Secret values belong in http-client.private.env.json, which you keep out of git. Storing secrets in the macOS Keychain is planned. Nothing is uploaded by the app."}},
+    {"@type": "Question", "name": "Is it compatible with the JetBrains HTTP Client?", "acceptedAnswer": {"@type": "Answer", "text": "Teapot reads and writes the JetBrains .http format and the same environment files, so you can use one set of files in both. JavaScript pre-request and response scripts, tests and loops are in progress."}},
+    {"@type": "Question", "name": "Is 418 Teapot free and open source?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The source code is on GitHub under the Apache License 2.0. A Mac App Store release is coming soon."}}
+  ]
+}</script>
+<link rel="stylesheet" href="/apps/teapot/style.css?v=1">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="teapot" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 29h30c0 11-6 20-15 20s-15-9-15-20z"/><path d="M21 29c1-5 5-8 11-8s10 3 11 8"/><path d="M32 21v-3"/><path d="M17.5 34C12 33 9 29 7.5 24"/><path d="M46.5 32c5-1 8.5 1.5 8.5 5.5s-3.5 7-9.5 7.5"/><path d="M23 53h18"/></g></symbol>
+</svg>
+<header class="site"><div class="wrap">
+  <a class="brand" href="/apps/teapot"><svg aria-hidden="true"><use href="#teapot"/></svg><span>418 Teapot</span></a>
+  <nav class="main" aria-label="Main">
+    <a class="hide-sm" href="/apps/teapot#features">Features</a>
+    <a href="/apps/teapot/privacy">Privacy</a>
+    <a href="/apps/teapot/support" aria-current="page">Support</a>
+    <a href="https://github.com/sagan-dev/teapot">GitHub</a>
+  </nav>
+</div></header>
+<main>
+<div class="wrap"><article class="doc">
+<h1>Support</h1>
+<p class="meta">Found a bug or missing a feature? Open an issue on <a href="https://github.com/sagan-dev/teapot/issues">GitHub</a>. For anything else, use the <a href="https://sagan.dev">contact form at the bottom of sagan.dev</a>.</p>
+
+<div class="faq">
+<details open><summary>What do I need to run 418 Teapot?</summary><p>A Mac with macOS 26 or newer. The app is built for macOS 26 and uses its Liquid Glass design, so earlier versions are not supported. An iPadOS 26 version is planned.</p></details>
+<details><summary>Where can I get it?</summary><p>Right now you can build it from the <a href="https://github.com/sagan-dev/teapot">source code on GitHub</a> with Xcode. A Mac App Store release is coming soon.</p></details>
+<details><summary>Where are my environments and secrets stored?</summary><p>Environments come from <code>http-client.env.json</code> in the same folder as your <code>.http</code> files, exactly as in JetBrains IDEs. Put secret values (tokens, passwords) in <code>http-client.private.env.json</code> next to it and add that file to <code>.gitignore</code>; Teapot merges both, with private values taking precedence.</p><p>Storing secrets in the macOS Keychain instead of a file is planned. Either way, nothing is uploaded by the app: see the <a href="/apps/teapot/privacy">privacy policy</a>.</p></details>
+<details><summary>Is it compatible with the JetBrains HTTP Client?</summary><p>Yes, that is the point. Teapot uses the JetBrains <code>.http</code> format (<code>###</code> separators, <code># @name</code>, <code>{{variables}}</code>, dynamic variables such as <code>{{$uuid}}</code>, bodies from files with <code>&lt; ./file.json</code>) and the same environment files, so one set of files works in both.</p><p>JavaScript pre-request and response-handler scripts, <code>client.test</code> / <code>client.assert</code> and loops over array variables are being built now. If a file that works in a JetBrains IDE does not work in Teapot, please <a href="https://github.com/sagan-dev/teapot/issues">open an issue</a> with a minimal example.</p></details>
+<details><summary>Is 418 Teapot free and open source?</summary><p>Yes. The full source code is on <a href="https://github.com/sagan-dev/teapot">GitHub</a> under the Apache License 2.0, and you are welcome to report issues and send pull requests.</p></details>
+<details><summary>Does Teapot send my requests through a server?</summary><p>No. Requests go directly from your device to the address in the request. There is no account, no analytics and no server of ours in between.</p></details>
+<details><summary>Can I import from Postman or cURL?</summary><p>Not yet. Import from <code>curl</code> commands and Postman collections and environments is on the roadmap. Until then, <em>Copy as cURL</em> works in the other direction.</p></details>
+<details><summary>Why is it called 418 Teapot?</summary><p>HTTP status 418 “I'm a teapot” comes from <a href="https://www.rfc-editor.org/rfc/rfc2324">RFC 2324</a>, the 1998 April Fools' Hyper Text Coffee Pot Control Protocol. A teapot asked to brew coffee answers with 418.</p></details>
+</div>
+
+<h2>Reporting a problem</h2>
+<p>A good bug report on <a href="https://github.com/sagan-dev/teapot/issues">GitHub issues</a> includes your macOS version, the Teapot version or commit, and a small <code>.http</code> snippet that shows the problem. Please remove tokens, passwords and private hostnames before posting.</p>
+</article></div>
+</main>
+<footer class="site"><div class="wrap">
+  <div>Made by <a href="https://sagan.dev">Michal Sagan</a> · <a href="https://sagan.dev">sagan.dev</a></div>
+  <div><a href="/apps/teapot">418 Teapot</a> · <a href="/apps/teapot/privacy">Privacy</a> · <a href="/apps/teapot/support">Support</a> · <a href="https://github.com/sagan-dev/teapot">GitHub</a></div>
+</div></footer>
+</body>
+</html>
