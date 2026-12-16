@@ -146,6 +146,21 @@ export const pl: Translations = {
         ],
       },
       {
+        title: "418 Teapot – HTTP Client",
+        company: "Open source",
+        period: "2026 - Obecnie",
+        description:
+          "Natywny klient HTTP open source na macOS i iPadOS. Obsługuje pliki .http w formacie JetBrains trzymane w repozytorium git, wiele kolekcji OpenAPI, skrypty JavaScript dla zapytań i odpowiedzi oraz pętle sterowane danymi. Zbudowany w Swift 6 i SwiftUI (Liquid Glass).",
+        technologies: ["Swift", "SwiftUI", "macOS", "iPadOS", "OpenAPI", "Open source"],
+        impact: [
+          "Czyta pliki .http prosto z repozytorium, ze środowiskami",
+          "Wiele kolekcji OpenAPI obok siebie",
+          "W rozwoju: skrypty zapytań w JavaScript i pętle sterowane danymi",
+        ],
+        url: "https://github.com/sagan-dev/teapot",
+        urlLabel: "Zobacz na GitHubie",
+      },
+      {
         title: "Cardevo",
         company: "Cardevo",
         period: "2026 - Obecnie",
