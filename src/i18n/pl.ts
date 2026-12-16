@@ -165,6 +165,21 @@ export const pl: Translations = {
         ],
       },
       {
+        title: "418 Teapot — klient HTTP",
+        company: "Open source",
+        period: "2026 - Obecnie",
+        description:
+          "Natywny klient HTTP open source na macOS i iPadOS. Działa na plikach .http w formacie JetBrains trzymanych w repozytorium git projektu, z wieloma kolekcjami OpenAPI, skryptami JavaScript i pętlami na danych. Napisany w Swift 6 i SwiftUI.",
+        technologies: ["Swift 6", "SwiftUI", "JavaScriptCore", "OpenAPI", "JetBrains .http"],
+        impact: [
+          "Requesty to zwykłe pliki .http obok kodu, a nie konto w chmurze",
+          "Zgodny z formatem JetBrains HTTP Client, skryptami i pętlami",
+          "Open source na licencji Apache 2.0, w aktywnym rozwoju",
+        ],
+        url: "https://github.com/sagan-dev/teapot",
+        urlLabel: "Kod źródłowy na GitHubie",
+      },
+      {
         title: "Globalna GraphQL Federation dla Commerce",
         company: "Heineken",
         period: "2024 - Obecnie",

@@ -1,11 +1,11 @@
 "use client";
 
-import { ArrowUpDown, ExternalLink, FileSignature, GitBranch, Users, Wallet, Zap } from "lucide-react";
+import { ArrowUpDown, Coffee, ExternalLink, FileSignature, GitBranch, Users, Wallet, Zap } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { motion } from "framer-motion";
 import { useLanguage } from "@/contexts/LanguageContext";
 
-const icons: LucideIcon[] = [ArrowUpDown, FileSignature, Wallet, GitBranch, Users, Zap, ExternalLink, GitBranch, Zap];
+const icons: LucideIcon[] = [ArrowUpDown, FileSignature, Wallet, Coffee, GitBranch, Users, Zap, ExternalLink, GitBranch, Zap];
 
 export function Projects() {
   const { t } = useLanguage();

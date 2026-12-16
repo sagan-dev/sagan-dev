@@ -40,6 +40,7 @@ Defining and governing target architecture for global digital commerce platforms
 - **Cardevo**: digital loyalty cards (stamps, points, coupons, passes, gift vouchers, tickets) in Apple Wallet and Google Wallet for local businesses (cardevo.pl)
 - **ePodpis**: iPhone app for signing PDF documents with the Polish e-ID card over NFC (epodpis.app)
 - **Standup**: macOS menu bar app for sit/stand desks
+- **418 Teapot**: open-source native HTTP client for macOS/iPadOS (JetBrains .http files, OpenAPI collections), github.com/sagan-dev/teapot
 
 ## Certifications
 - Introduction to Platform Engineering (Platform Engineering, Jan 2026)
