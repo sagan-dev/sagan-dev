@@ -72,16 +72,10 @@ const nextConfig: NextConfig = {
     ];
     // ePodpis: Polish-only static pages in public/apps/epodpis.
     const epodpisPages = ["", "/privacy", "/terms", "/support"];
-    // 418 Teapot: English-only static pages in public/apps/teapot. Also served at the root of
-    // teapot.sagan.dev; the pages use absolute /apps/teapot/... links, which work on both hosts.
+    // 418 Teapot: English-only static pages in public/apps/teapot.
     const teapotPages = ["", "/privacy", "/support"];
     return {
-      // Host-based rules must run before the app routes, otherwise "/" would render the home page.
-      beforeFiles: teapotPages.map((page) => ({
-        source: page || "/",
-        has: [{ type: "host" as const, value: "teapot.sagan.dev" }],
-        destination: `/apps/teapot${page}/index.html`,
-      })),
+      beforeFiles: [],
       afterFiles: [
         ...pages.map((page) => ({
           source: `/apps/standup${page}`,

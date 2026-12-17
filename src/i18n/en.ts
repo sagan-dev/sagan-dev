@@ -167,15 +167,15 @@ export const en = {
         company: "Open source",
         period: "2026 - Present",
         description:
-          "Native open-source HTTP client for macOS and iPadOS. Works with JetBrains .http files kept in the project's git repo, multiple OpenAPI collections, JavaScript request/response scripts and data-driven loops. Built with Swift 6 and SwiftUI.",
-        technologies: ["Swift 6", "SwiftUI", "JavaScriptCore", "OpenAPI", "JetBrains .http"],
+          "Native open-source HTTP client for macOS and iPadOS. Works with JetBrains .http files kept in the project's git repo, multiple OpenAPI collections, JavaScript request/response scripts, GraphQL with federation, Postman import, a mock server and data-driven runs from CSV. Built with Swift 6 and SwiftUI.",
+        technologies: ["Swift 6", "SwiftUI", "JavaScriptCore", "OpenAPI", "GraphQL", "JetBrains .http"],
         impact: [
           "Requests live as plain .http files next to the code, not in a cloud account",
           "Compatible with the JetBrains HTTP Client format, scripts and loops",
           "Open source under Apache 2.0 on GitHub (sagan-dev/teapot), in active development",
         ],
         url: "/apps/teapot",
-        urlLabel: "418 Teapot: HTTP client for Mac",
+        urlLabel: "418 Teapot: HTTP client for Mac and iPad",
       },
       {
         title: "Global Commerce GraphQL Federation",
