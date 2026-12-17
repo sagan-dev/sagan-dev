@@ -5,6 +5,9 @@ import type { LucideIcon } from "lucide-react";
 import { motion } from "framer-motion";
 import { useLanguage } from "@/contexts/LanguageContext";
 
+// Projects with their own app icon (index in t.projects.items).
+const appIcons: Record<number, string> = { 3: "/apps/teapot/assets/icon-192.png" };
+
 const icons: LucideIcon[] = [ArrowUpDown, FileSignature, Wallet, Coffee, GitBranch, Users, Zap, ExternalLink, GitBranch, Zap];
 
 export function Projects() {
@@ -43,9 +46,14 @@ export function Projects() {
                 className="group bg-slate-800/50 border border-slate-700 rounded-xl p-6 hover:border-cyan-500/50 transition-all hover:shadow-lg hover:shadow-cyan-500/10"
               >
                 <div className="flex items-start gap-4 mb-4">
-                  <div className="p-3 bg-gradient-to-br from-cyan-500/20 to-blue-500/20 rounded-lg group-hover:from-cyan-500/30 group-hover:to-blue-500/30 transition-colors">
-                    <Icon className="w-6 h-6 text-cyan-400" />
-                  </div>
+                  {appIcons[index] ? (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img src={appIcons[index]} alt="" width={48} height={48} className="w-12 h-12 rounded-xl shrink-0" />
+                  ) : (
+                    <div className="p-3 bg-gradient-to-br from-cyan-500/20 to-blue-500/20 rounded-lg group-hover:from-cyan-500/30 group-hover:to-blue-500/30 transition-colors">
+                      <Icon className="w-6 h-6 text-cyan-400" />
+                    </div>
+                  )}
                   <div className="flex-1">
                     <h3 className="text-xl text-white mb-1">{project.title}</h3>
                     <div className="flex items-center gap-2 text-sm text-slate-400">
