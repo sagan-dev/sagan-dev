@@ -372,10 +372,12 @@ function PillList({ items, emptyLabel }: { items: string[]; emptyLabel: string }
 
 function CustomToolIcon({
   iconBase,
+  iconSrc,
   title,
   size = 48,
 }: {
-  iconBase: string;
+  iconBase?: string;
+  iconSrc?: string;
   title: string;
   size?: number;
 }) {
@@ -385,7 +387,7 @@ function CustomToolIcon({
       style={{ width: size, height: size }}
     >
       <Image
-        src={getDevToolIconPath(iconBase, 192)}
+        src={iconSrc ?? getDevToolIconPath(iconBase ?? "", 192)}
         alt=""
         aria-hidden="true"
         title={title}
@@ -894,6 +896,9 @@ function DevToolContent({ tool, framed = true }: { tool: DevToolSlug; framed?: b
   }
 }
 
+// Native app, not an in-browser tool: linked from the launcher instead of being embedded.
+const TEAPOT_LINK = { href: "/apps/teapot", iconSrc: "/apps/teapot/assets/icon-192.png" } as const;
+
 function getDevToolText(tool: DevToolSlug, copy: ToolboxCopy) {
   switch (tool) {
     case "jwt-decoder":
@@ -1018,6 +1023,18 @@ export function DevToolLauncher() {
                   </button>
                 );
               })}
+              <Link
+                href={TEAPOT_LINK.href}
+                data-testid="dev-tool-overlay-teapot"
+                onClick={() => setIsMenuOpen(false)}
+                className="flex w-full items-start gap-3 rounded-lg border border-slate-700 bg-slate-800/70 p-3 text-left transition-colors hover:border-cyan-500/50 hover:bg-slate-800"
+              >
+                <CustomToolIcon iconSrc={TEAPOT_LINK.iconSrc} title={copy.teapot.title} size={44} />
+                <span className="min-w-0 flex-1">
+                  <span className="block text-base text-white">{copy.teapot.title}</span>
+                  <span className="mt-1 block text-sm leading-relaxed text-slate-400">{copy.teapot.subtitle}</span>
+                </span>
+              </Link>
             </div>
           </div>
         ) : null}
