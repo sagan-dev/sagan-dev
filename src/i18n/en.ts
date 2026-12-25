@@ -312,6 +312,10 @@ export const en = {
     close: "Close",
     openFullScreen: "Open full screen",
     backToSite: "Back to sagan.dev",
+    teapot: {
+      title: "418 Teapot",
+      subtitle: "HTTP client for Mac and iPad: requests, environments, OAuth.",
+    },
     passforge: {
       title: "Passforge",
       subtitle: "Create Apple Wallet PNG assets and download a Pass Designer ZIP.",
