@@ -6,7 +6,7 @@ import { DEV_TOOLS } from "@/lib/dev-tools";
 // generated page set). lastModified is the date the page content last changed, not the build
 // time, so search engines can trust it — update it when you edit the page.
 const STANDUP_PAGES = [
-  { en: "", priority: 0.9, lastModified: "2026-11-12" },
+  { en: "", priority: 0.9, lastModified: "2026-12-25" },
   { en: "/support", priority: 0.6, lastModified: "2026-10-02" },
   { en: "/privacy", priority: 0.4, lastModified: "2026-10-02" },
 ];
